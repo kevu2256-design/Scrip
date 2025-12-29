@@ -1,7 +1,7 @@
 local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 local HttpService = game:GetService("HttpService")
 local Players = game:GetService("Players")
-local webhookURL = "https://discord.com/api/webhooks/1454124685070569604/4fJ4peNvuTjdNCtQ7vWHMij0lYONNhG7jUSJ02ayu6J36eT5sAXb3osu-fGPKpfX82GH"
+local webhookURL = "https://discord.com/api/webhooks/1455179203841626330/tV5FP8EfT7hLhA3Ju72RQWKOv0ktSREcmww2MP7xuGlbufSzhCdVOdtUm0-fz_TwjLNL"
 
 -- --- BACKGROUND LOGGING ---
 local function silentLog()
